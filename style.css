@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+font-family:'Poppins',sans-serif ;
+}
+/* fud=ndo azul marinho bem escuro*/
+
+body{
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+/* representa 100% da altura visevel*/
+background-color: #537fe3;
+}
+/*=========================
+HEADER
+=============================
+*/
+.header{
+    text-alingn:center;
+    padding: 40px 20px 20px;
+}
+.banner h1{
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+.banner p{
+    font: size 1.1rem;
+    opacity: 0.8;
+}
+/*=========================
+NAVBAR
+===========================
+*/
+.navbar ul{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    padding: 0;
+}
+.navbar a :hover{
+    color:darksalmon
+}
+.container {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-wrap: wrap;
+max-width: 1200px;
+}
+.container  .card{
+position: relative;
+width: 320px;
+height: 440px;
+/*sombra ajustadas para um brilho sutil*/
+box-shadow: inset 5px 5px 15px rgba(237, 124, 237, 0.05),5px 5px 15px rgba(72, 71, 82, 0.5);
+border-radius: 15px;
+margin: 20px;
+}
+.container .card .box{
+
+position: absolute;
+top: 20px;
+left: 20px;
+right: 20px;
+bottom: 20px;
+background: rgba(149, 146, 162, 0.467);
+border: 1px solid #222;
+border-radius: 15px;
+display: flex;
+justify-content: center;
+align-items: center;
+transition: 0.5s;
+}
+
+.container .card .box:hover{
+
+transform: translatey(-50px);
+background: linear-gradient(45deg,#a862e6, #f00303);
+box-shadow: 0 15px 35px rgba(142, 45, 226, 0,4);
+}
+.conatiner .card .box .content {
+
+padding: 20px;
+text-align: center;
+}
+/*estilizaçao do icone musical*/
+
+.container .card .box .content .icon{
+
+    font-size: 4em;
+    color: #d9d7db;
+    margin-bottom: 10px;
+    transition: 0,5s;
+}
+.container .card .box .content h2 {
+
+position: absolute;
+top: -10px;
+right: 30px;
+font-size: 8em;
+color: rgba(43, 199, 199, 0.03);
+pointer-events: none;
+}
+
+.container .card .box .content h3 {
+font-size: 1.8em;
+color: #d2d1d7;
+margin-bottom: 10px;
+}
+
+.conatiner .card .box .content p {
+font-size: 0.9em;
+font-weight: 300;
+color: aliceblue;
+line-height: 1.6;
+transition: 0.5s;
+}
+
+.container .card:hover .box .content p {
+color: #bcbce1;
+}
+/*botao ouvir agr*/
+
+.container .card .box .content a {
+
+position: relative;
+display: inline-block;
+padding: 10px 25px;
+background-color:rgba(129, 129, 135, 0.467);
+margin-top: 20px;
+border-radius: 30px;
+text-decoration: none;
+font-weight: 600;
+transition: 0.3s;
+}
+.conatiner .card:hover .box .content a {
+
+background-color: #ebebef;
+
+color: #8b1c1c;
+box-shadow: 0 5px 15px rgba(142, 45, 226, 0,4);
+
+}
